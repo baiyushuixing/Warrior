@@ -1,0 +1,30 @@
+# Unreal Engine — generated directories
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Unreal Engine — generated project files
+*.sln
+*.suo
+*.user
+*.xcworkspace
+*.xcodeproj
+.idea/
+
+# Unreal Engine — compiled plugin DLLs
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+
+# Rider
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
